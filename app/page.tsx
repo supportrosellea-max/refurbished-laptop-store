@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Search, Heart, ShoppingCart, Package, Headphones, Menu, Laptop, Truck, ShieldCheck, BadgeCheck, RefreshCw, FileText, ChevronRight, Star, Tag, Home, Grid3X3, X, CheckCircle2 } from "lucide-react";
+import { Search, Heart, ShoppingCart, Package, Headphones, Laptop, Truck, ShieldCheck, BadgeCheck, RefreshCw, FileText, Tag, Home } from "lucide-react";
 
 type Product = { id:number; brand:string; model:string; cpu:string; ram:string; storage:string; screen:string; price:number; mrp:number; grade:string; warranty:string; image:string; rating:string; reviews:number; };
 const products: Product[] = [
@@ -34,7 +34,7 @@ export default function HomePage(){
   <header className="header"><div className="container headmain">
    <a className="logo" href="#"><span className="logoicon">▱</span><span className="logotext">ReLaptop<sup>®</sup><small>Refurbished Laptops Store</small></span></a>
    <label className="search"><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search laptop by brand, model or processor..."/><button aria-label="Search"><Search size={19}/></button></label>
-   <div className="headactions"><button className="headaction" onClick={()=>notify(`${wish.length} items in wishlist`)}><Heart size={19}/><span>Wishlist</span></button><button className="headaction" onClick={()=>notify(`${cart.length} items in cart`)}><ShoppingCart size={19}/><b>{cart.length}</b><span>Cart</span></button><button className="headaction" onClick={()=>notify("Order tracking will be available after checkout")}><Package size={19}/><span>My Orders</span></button><button className="headaction" onClick={()=>notify("Support: add your WhatsApp number in settings")}><Headphones size={19}/><span>Support</span></button></div>
+   <div className="headactions"><button className="headaction" onClick={()=>notify(`${wish.length} items in wishlist`)}><Heart size={19}/><span>Wishlist</span></button><button className="headaction" onClick={()=>notify("Order tracking will be available after checkout")}><Package size={19}/><span>My Orders</span></button></div>
   </div><nav className="nav"><div className="container navinner"><button className="categorybtn" onClick={()=>document.getElementById("brands")?.scrollIntoView()}>☰ &nbsp; All Categories⌄</button><a href="#">Home</a><a href="#laptops">Laptops</a><a href="#brands">By Brand⌄</a><a href="#budget">By Budget⌄</a><a href="#deals">Deals</a><a href="#why">Why Refurbished?</a><a href="#footer">Support</a></div></nav></header>
   <div className="container">
    <section className="hero"><div className="hero-copy"><div className="eyebrow">Smart choice. Better value.</div><h1>Premium<br/><span>Refurbished</span> Laptops</h1><p>Tested • Certified • Warranty Included</p><div className="hero-points"><span>Quality Tested</span><span>6 Months Warranty*</span><span>7 Days Easy Return*</span></div><a className="primary" href="#laptops">Shop Now&nbsp; →</a></div><div className="hero-laptops"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=900&q=90" alt="Laptop product"/><img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=900&q=90" alt="Second laptop"/></div><div className="discount">Up to<strong>60%</strong>OFF</div></section>
