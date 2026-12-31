@@ -192,3 +192,11 @@
 .budget-active{border:2px solid var(--blue)!important;box-shadow:0 0 0 2px #0878f91a,0 3px 10px #0878f91a!important}
 @media(max-width:900px){.budget{min-height:76px;padding:8px 6px}}
 @media(max-width:480px){.budget{min-height:68px;padding:7px 4px}.budget strong{font-size:9px;line-height:1.2}.budget small{font-size:8px;line-height:1.15}}
+
+
+/* Search button: blue end-cap with icon centered in its full button area. */
+.search{align-items:stretch}
+.search button{display:flex;align-items:center;justify-content:center;align-self:stretch;flex:0 0 52px;height:auto;padding:0;margin:0;border:0;border-radius:0;background:var(--blue);color:#fff;cursor:pointer}
+.search button svg{display:block;width:21px;height:21px;stroke-width:2.2}
+@media(max-width:900px){.search button{flex-basis:48px}}
+@media(max-width:480px){.search button{flex-basis:44px}}
