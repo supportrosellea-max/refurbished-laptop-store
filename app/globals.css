@@ -209,3 +209,10 @@
   .budget strong{font-size:9px;line-height:1.1;margin:0}
   .budget small{display:none}
 }
+
+
+/* Mobile budget cards: final compact height override. */
+@media(max-width:480px){
+  .budget{height:25px;min-height:25px;padding:2px 3px}
+  .budget strong{font-size:8px;line-height:1;margin:0}
+}
