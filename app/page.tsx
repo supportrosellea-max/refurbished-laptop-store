@@ -18,7 +18,15 @@ const brands=[["Dell","dell"],["HP","hp"],["Lenovo","lenovo"],["Apple","apple"],
 const budgets=[["Under ₹5,000","Budget Laptops",0,5000],["₹5,000 – ₹10,000","Affordable",5000,10000],["₹10,000 – ₹15,000","Student Choice",10000,15000],["₹15,000 – ₹20,000","Professional",15000,20000],["₹20,000 – ₹30,000","Premium",20000,30000],["₹30,000+","High Performance",30000,999999]];
 const money=(n:number)=>"₹"+n.toLocaleString("en-IN");
 
-function ReviewCarousel(){\n const reviews=[["Laptop arrived clean and works smoothly. The specifications matched the listing.","Verified Buyer","Dell Latitude 5420"],["Good value for money and clear communication during delivery.","Happy Customer","HP EliteBook 840 G6"],["The laptop was packed carefully and setup was easy.","Verified Buyer","Lenovo ThinkPad T480"]];\n const [index,setIndex]=useState(0);\n useEffect(()=>{const timer=setInterval(()=>setIndex(i=>(i+1)%reviews.length),4000);return()=>clearInterval(timer)},[]);\n const r=reviews[index];\n return <div className="review-carousel"><article className="review review-slide"><div className="review-stars">★★★★★</div><p>“{r[0]}”</p><b>{r[1]}</b><small>{r[2]}</small></article><div className="review-dots">{reviews.map((_,i)=><button key={i} aria-label={`Show review ${i+1}`} className={i===index?"active":""} onClick={()=>setIndex(i)}/>)}</div></div>;\n}\n\nexport default function HomePage(){
+function ReviewCarousel(){
+ const reviews=[["Laptop arrived clean and works smoothly. The specifications matched the listing.","Verified Buyer","Dell Latitude 5420"],["Good value for money and clear communication during delivery.","Happy Customer","HP EliteBook 840 G6"],["The laptop was packed carefully and setup was easy.","Verified Buyer","Lenovo ThinkPad T480"]];
+ const [index,setIndex]=useState(0);
+ useEffect(()=>{const timer=setInterval(()=>setIndex(i=>(i+1)%reviews.length),4000);return()=>clearInterval(timer)},[]);
+ const r=reviews[index];
+ return <div className="review-carousel"><article className="review review-slide"><div className="review-stars">★★★★★</div><p>“{r[0]}”</p><b>{r[1]}</b><small>{r[2]}</small></article><div className="review-dots">{reviews.map((_,i)=><button key={i} aria-label={`Show review ${i+1}`} className={i===index?"active":""} onClick={()=>setIndex(i)}/>)}</div></div>;
+}
+
+export default function HomePage(){
  const [query,setQuery]=useState(""); const [brand,setBrand]=useState(""); const [maxPrice,setMaxPrice]=useState(999999);
  const [cart,setCart]=useState<number[]>([]); const [cartReady,setCartReady]=useState(false); const [wish,setWish]=useState<number[]>([]); const [wishReady,setWishReady]=useState(false); const [compare,setCompare]=useState<number[]>([]);
  useEffect(()=>{try{const saved=localStorage.getItem("relaptop-cart");if(saved)setCart(JSON.parse(saved));}catch{}setCartReady(true)},[]);
