@@ -355,3 +355,8 @@
 .hero-image-only{display:block!important;min-height:0!important;height:auto!important;padding:0!important;overflow:hidden;border-radius:14px}
 .hero-uploaded-banner{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
 @media(max-width:700px){.hero-image-only{min-height:0!important;padding:0!important}.hero-uploaded-banner{aspect-ratio:2.25/1;object-fit:cover}}
+
+/* Final hero height adjustment: shorter on mobile and desktop */
+.hero{min-height:240px}
+@media(max-width:900px){.hero{min-height:220px}}
+@media(max-width:480px){.hero{min-height:175px}}
