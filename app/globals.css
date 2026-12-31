@@ -300,3 +300,17 @@
 .product-main-link{display:block;color:inherit;text-decoration:none;cursor:pointer}
 .product-main-link:hover h3{color:var(--blue)}
 .product-main-link:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:7px}
+
+/* Similar laptop recommendations on product detail pages */
+.similar-products-section{margin-top:24px;padding:17px;background:#fff;border:1px solid var(--line);border-radius:13px}
+.similar-products-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.similar-product-card{display:flex;flex-direction:column;gap:6px;min-width:0;padding:10px;border:1px solid #e6eaf0;border-radius:10px;color:inherit;text-decoration:none;background:#fff}
+.similar-product-card img{width:100%;height:115px;object-fit:contain;background:#f7f9fc;border-radius:7px}
+.similar-product-card .similar-brand{font-size:10px;color:#1673c9;font-weight:800}
+.similar-product-card>b{font-size:12px;line-height:1.35}
+.similar-product-card>small{font-size:10px;line-height:1.4;color:#667085}
+.similar-product-card>div{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.similar-product-card strong{font-size:14px}.similar-product-card del{font-size:10px;color:#98a2b3}
+.similar-rating{font-size:10px;color:#c88700;font-weight:700}
+.similar-product-card:hover{border-color:var(--blue);box-shadow:0 4px 14px #0b72d51a}
+@media(max-width:600px){.similar-products-section{padding:12px}.similar-products-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.similar-product-card{padding:8px}.similar-product-card img{height:90px}.similar-product-card>b{font-size:11px}}
