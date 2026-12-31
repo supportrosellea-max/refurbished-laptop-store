@@ -224,3 +224,20 @@
   .brandgrid{padding-bottom:0}
   .sectionhead{margin-bottom:9px}
 }
+
+
+/* Keep budget cards close together instead of spreading them across the row. */
+@media(max-width:480px){
+  .budgetgrid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    justify-content:stretch;
+    column-gap:8px;
+    row-gap:8px;
+  }
+  .budget{
+    width:100%;
+    min-width:0;
+    box-sizing:border-box;
+  }
+}
