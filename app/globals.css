@@ -72,3 +72,47 @@
   .addcart{height:42px;min-height:42px;padding:0 6px;font-size:11px;gap:6px}
   .addcart svg{width:15px;height:15px}
 }
+
+
+/* Brand carousel: one compact row on phones, swipe horizontally for more brands. */
+@media(max-width:900px){
+ .brandgrid{
+   display:flex;
+   flex-wrap:nowrap;
+   gap:9px;
+   overflow-x:auto;
+   overflow-y:hidden;
+   padding:3px 2px 10px;
+   scroll-snap-type:x mandatory;
+   -webkit-overflow-scrolling:touch;
+   scrollbar-width:none;
+ }
+ .brandgrid::-webkit-scrollbar{display:none}
+ .brandcard{
+   flex:0 0 104px;
+   width:104px;
+   min-height:67px;
+   padding:7px 6px;
+   gap:3px;
+   scroll-snap-align:start;
+ }
+ .brandlogo{font-size:18px}
+ .brandcard b{font-size:10px}
+ .brandcard-active{border:2px solid var(--blue)!important;background:#eff6ff!important}
+ .selected-mark{display:none!important}
+ .budgetgrid{gap:8px}
+ .budget{min-height:104px;padding:10px 7px;border:2px solid transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+ .budget strong{font-size:11px;line-height:1.25}
+ .budget small{font-size:9px;line-height:1.2}
+ .budget-active{border-color:var(--blue)!important;box-shadow:0 0 0 3px #0878f91a,0 4px 12px #0878f91a;background:#eaf3ff!important;color:#075fc4}
+ .budget-active svg{color:var(--blue)}
+}
+@media(max-width:480px){
+ .brandgrid{gap:8px}
+ .brandcard{flex-basis:94px;width:94px;min-height:63px}
+ .budgetgrid{gap:7px}
+ .budget{min-height:92px;padding:8px 4px;border-radius:10px}
+ .budget svg{width:19px;height:19px}
+ .budget strong{font-size:9px}
+ .budget small{font-size:8px}
+}
