@@ -352,9 +352,10 @@
 
 /* Uploaded ReLaptop hero banner image */
 /* Responsive uploaded hero banner: taller on desktop, more compact on mobile */
+/* Hero banner follows the uploaded artwork's 16:9 proportions */
 .hero-image-only{display:block!important;min-height:0!important;height:auto!important;padding:0!important;overflow:hidden;border-radius:14px}
-.hero-uploaded-banner{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
-@media(max-width:700px){.hero-image-only{min-height:0!important;padding:0!important}.hero-uploaded-banner{aspect-ratio:2.25/1;object-fit:cover}}
+.hero-uploaded-banner{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:14px}
+@media(max-width:700px){.hero-image-only{min-height:0!important;padding:0!important}.hero-uploaded-banner{aspect-ratio:16/9;object-fit:cover;object-position:center}}
 
 /* Final hero height adjustment: shorter on mobile and desktop */
 .hero{min-height:240px}
