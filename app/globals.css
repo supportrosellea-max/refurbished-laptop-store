@@ -502,3 +502,123 @@
     margin-top: 42px !important;
   }
 }
+
+
+/* Final mobile hero correction: compact 17:9 banner, not a tall poster. */
+@media (max-width: 700px) {
+  .hero.hero-restored {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: 17 / 9 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 14px 14px !important;
+    gap: 4px !important;
+    overflow: hidden !important;
+  }
+
+  .hero.hero-restored .hero-copy {
+    width: 59% !important;
+    max-width: 59% !important;
+    flex: 0 0 59% !important;
+    min-width: 0 !important;
+  }
+
+  .hero.hero-restored .eyebrow {
+    font-size: clamp(6px, 1.8vw, 9px) !important;
+    letter-spacing: .7px !important;
+  }
+
+  .hero.hero-restored h1 {
+    font-size: clamp(17px, 5.1vw, 25px) !important;
+    line-height: 1.06 !important;
+    letter-spacing: -.6px !important;
+    margin: 7px 0 6px !important;
+  }
+
+  .hero.hero-restored p {
+    font-size: clamp(8px, 2.3vw, 11px) !important;
+    line-height: 1.25 !important;
+    margin: 0 0 7px !important;
+  }
+
+  .hero.hero-restored .hero-points {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 3px !important;
+    font-size: clamp(7px, 1.9vw, 9px) !important;
+    line-height: 1.15 !important;
+    margin: 0 0 8px !important;
+  }
+
+  .hero.hero-restored .hero-points span:before {
+    font-size: 11px !important;
+    margin-right: 3px !important;
+  }
+
+  .hero.hero-restored .primary {
+    min-height: 29px !important;
+    padding: 0 11px !important;
+    font-size: 9px !important;
+    border-radius: 6px !important;
+  }
+
+  .hero.hero-restored .hero-laptops {
+    position: absolute !important;
+    right: 1% !important;
+    bottom: 10% !important;
+    width: 42% !important;
+    max-width: none !important;
+    height: 68% !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+  }
+
+  .hero.hero-restored .hero-laptop-main {
+    top: 3% !important;
+    right: 17% !important;
+    width: 75% !important;
+    height: 69% !important;
+    padding: 4px !important;
+  }
+
+  .hero.hero-restored .hero-laptop-secondary {
+    right: 0 !important;
+    bottom: 7% !important;
+    width: 61% !important;
+    height: 53% !important;
+    padding: 4px !important;
+  }
+
+  .hero.hero-restored .hero-image-caption {
+    left: 0 !important;
+    bottom: -1% !important;
+    font-size: clamp(5px, 1.4vw, 7px) !important;
+    letter-spacing: .5px !important;
+  }
+
+  .hero.hero-restored .discount {
+    top: 5px !important;
+    right: 7px !important;
+    padding: 5px 7px !important;
+    font-size: 7px !important;
+  }
+
+  .hero.hero-restored .discount strong {
+    font-size: 15px !important;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero.hero-restored { padding: 11px !important; }
+  .hero.hero-restored .hero-copy {
+    width: 61% !important;
+    max-width: 61% !important;
+    flex-basis: 61% !important;
+  }
+  .hero.hero-restored .hero-laptops { width: 40% !important; }
+}
