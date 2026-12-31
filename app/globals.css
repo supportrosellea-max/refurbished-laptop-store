@@ -241,3 +241,11 @@
     box-sizing:border-box;
   }
 }
+
+/* Brand logo images */
+.brandlogo{display:flex;align-items:center;justify-content:center;width:100%;height:27px}
+.brandlogo img{display:block;width:auto;max-width:82px;height:25px;max-height:25px;object-fit:contain}
+@media(max-width:480px){
+ .brandlogo{height:23px}
+ .brandlogo img{max-width:68px;height:21px;max-height:21px}
+}
