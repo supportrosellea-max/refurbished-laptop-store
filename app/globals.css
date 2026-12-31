@@ -200,3 +200,12 @@
 .search button svg{display:block;width:21px;height:21px;stroke-width:2.2}
 @media(max-width:900px){.search button{flex-basis:48px}}
 @media(max-width:480px){.search button{flex-basis:44px}}
+
+
+/* Mobile budget cards: fixed compact dimensions requested. */
+@media(max-width:480px){
+  .budgetgrid{grid-template-columns:repeat(3,90px);justify-content:space-between;gap:7px}
+  .budget{width:90px;min-width:90px;height:45px;min-height:45px;padding:4px 3px;box-sizing:border-box}
+  .budget strong{font-size:9px;line-height:1.1;margin:0}
+  .budget small{display:none}
+}
