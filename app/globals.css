@@ -631,3 +631,33 @@
 .deal .primary{width:auto;white-space:nowrap}
 @media(max-width:900px){.deal{display:flex;min-height:125px;gap:10px;padding:13px;flex-wrap:wrap}.deal img{width:120px;height:80px}.deal h3{font-size:13px}.deal strong{font-size:17px}.deal .primary{font-size:10px;padding:9px 12px}}
 @media(max-width:480px){.deal{margin-top:12px;min-height:110px;gap:8px;padding:10px}.deal img{width:88px;height:65px}.deal h3{font-size:11px}.deal strong{font-size:14px}.coupon{font-size:8px;padding:6px}.deal small{font-size:8px;margin:3px}.deal .primary{font-size:9px;padding:7px 9px}}
+
+/* Flipkart-inspired laptop catalogue filters */
+.catalog-toolbar{display:flex;align-items:center;gap:12px;margin:18px 0 14px}
+.catalog-search{flex:1;min-width:180px}
+.catalog-search input{width:100%;height:42px;border:1px solid var(--line);border-radius:8px;padding:0 13px;outline:none}
+.catalog-sort{display:flex;align-items:center;gap:8px;font-size:12px;color:#475467;white-space:nowrap}
+.catalog-sort select{height:42px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:white;color:#17243a}
+.catalog-mobile-filter{display:none;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:11px 13px;color:#17243a;font-weight:700}
+.catalog-mobile-filter b{background:var(--blue);color:white;border-radius:12px;padding:1px 6px}
+.catalog-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px;align-items:start}
+.catalog-sidebar{border:1px solid var(--line);border-radius:10px;padding:14px;background:white;position:sticky;top:15px;max-height:calc(100vh - 30px);overflow:auto}
+.catalog-filter-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line);font-size:15px}
+.catalog-filter-head button{border:0;background:none;color:var(--blue);font-size:11px;font-weight:800}
+.catalog-filter-group{padding:13px 0;border-bottom:1px solid #edf0f4}
+.catalog-filter-group:last-child{border-bottom:0}
+.catalog-filter-group h3{font-size:12px;margin:0 0 10px;color:#17243a}
+.catalog-check{display:flex;align-items:center;gap:8px;margin:9px 0;font-size:12px;color:#344054;cursor:pointer}
+.catalog-check input{accent-color:var(--blue);width:15px;height:15px;margin:0}
+.catalog-results{min-width:0}
+.catalog-results .brand-products{grid-template-columns:repeat(3,minmax(0,1fr))}
+.catalog-active{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:0 0 12px;font-size:11px;color:#667085}
+.catalog-active button{border:1px solid #c9e0ff;background:#eff6ff;color:#17539a;border-radius:20px;padding:5px 9px;font-size:10px}
+.catalog-overlay{position:fixed;inset:0;background:#0007;z-index:100;display:flex;justify-content:flex-end}
+.catalog-drawer{width:min(360px,88vw);height:100%;overflow:auto;background:#fff;padding:16px 18px 90px;box-shadow:-8px 0 28px #0002}
+.catalog-drawer .catalog-filter-head{position:sticky;top:-16px;background:white;padding:10px 0;z-index:2}
+.catalog-drawer-actions{position:fixed;bottom:0;right:0;width:min(360px,88vw);background:white;border-top:1px solid var(--line);padding:12px;display:flex;gap:10px}
+.catalog-drawer-actions button{flex:1;border:1px solid var(--line);border-radius:7px;padding:12px;font-weight:800;background:white;color:#17243a}
+.catalog-drawer-actions button:last-child{background:var(--blue);border-color:var(--blue);color:white}
+@media(max-width:900px){.catalog-layout{grid-template-columns:190px minmax(0,1fr);gap:12px}.catalog-results .brand-products{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.catalog-toolbar{gap:8px;flex-wrap:wrap}.catalog-search{flex-basis:100%}.catalog-mobile-filter{display:flex}.catalog-sort{margin-left:auto}.catalog-layout{display:block}.catalog-sidebar{display:none}.catalog-results .brand-products{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.catalog-results .brand-product{padding:8px}.catalog-sort select{max-width:145px}.catalog-active{margin-top:5px}}
