@@ -47,7 +47,7 @@ export default function HomePage(){
    <a className="logo" href="#"><span className="logoicon">▱</span><span className="logotext">ReLaptop<sup>®</sup><small>Refurbished Laptops Store</small></span></a>
    <form className="search" onSubmit={e=>{e.preventDefault();setShowAll(true);document.getElementById("laptops")?.scrollIntoView({behavior:"smooth",block:"start"});}}><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search laptop by brand, model or processor..." aria-label="Search laptops"/><button type="submit" aria-label="Search"><Search size={20}/></button></form>
    <div className="headactions"><a className="headaction" href="/wishlist" aria-label={`Wishlist, ${wish.length} saved items`}><Heart size={19}/><b>{wish.length}</b><span>Wishlist</span></a><a className="headaction" href="/orders"><Package size={19}/><span>My Orders</span></a></div>
-  </div><nav className="nav"><div className="container navinner"><button className="categorybtn" onClick={()=>document.getElementById("brands")?.scrollIntoView()}>☰ &nbsp; All Categories⌄</button><a href="#">Home</a><a href="#laptops">Laptops</a><a href="#brands">By Brand⌄</a><a href="#budget">By Budget⌄</a><a href="#deals">Deals</a><a href="#why">Why Refurbished?</a><a href="#footer">Support</a></div></nav></header>
+  </div><nav className="nav"><div className="container navinner"><a className="categorybtn" href="/laptops">☰ &nbsp; All Categories⌄</a><a href="/">Home</a><a href="/laptops">Laptops</a><a href="/deals">Deals</a><a href="/why-refurbished">Why Refurbished?</a><a href="/support">Support</a></div></nav></header>
   <div className="container">
    <section className="hero hero-restored">
     <div className="hero-copy">
