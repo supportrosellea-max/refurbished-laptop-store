@@ -622,3 +622,12 @@
   }
   .hero.hero-restored .hero-laptops { width: 40% !important; }
 }
+
+/* Navigation and deal placement refinements */
+.productlayout{display:block!important}
+.deal{margin-top:16px;min-height:150px;display:flex;flex-direction:row;align-items:center;justify-content:space-evenly;gap:18px;padding:18px 24px}
+.deal h3{margin:0;white-space:nowrap}
+.deal img{width:180px;height:105px;object-fit:cover;border-radius:8px}
+.deal .primary{width:auto;white-space:nowrap}
+@media(max-width:900px){.deal{display:flex;min-height:125px;gap:10px;padding:13px;flex-wrap:wrap}.deal img{width:120px;height:80px}.deal h3{font-size:13px}.deal strong{font-size:17px}.deal .primary{font-size:10px;padding:9px 12px}}
+@media(max-width:480px){.deal{margin-top:12px;min-height:110px;gap:8px;padding:10px}.deal img{width:88px;height:65px}.deal h3{font-size:11px}.deal strong{font-size:14px}.coupon{font-size:8px;padding:6px}.deal small{font-size:8px;margin:3px}.deal .primary{font-size:9px;padding:7px 9px}}
