@@ -27,7 +27,8 @@ export default function LaptopsPage(){
  const [minRating,setMinRating]=useState(0);
  const [sort,setSort]=useState("featured");
  const [grade,setGrade]=useState<string[]>([]);
- const [mobileFilters,setMobileFilters]=useState(false);\n const [showFilters,setShowFilters]=useState(false);
+ const [mobileFilters,setMobileFilters]=useState(false);
+ const [showFilters,setShowFilters]=useState(false);
  const [search,setSearch]=useState("");
  const toggle=(value:string,values:string[],setter:(v:string[])=>void)=>setter(values.includes(value)?values.filter(x=>x!==value):[...values,value]);
  const filtered=useMemo(()=>products.filter(p=>(!selectedBrands.length||selectedBrands.includes(p.brand))&&(!selectedRams.length||selectedRams.includes(p.ram))&&(!selectedStorage.length||selectedStorage.includes(p.storage))&&(!selectedProcessors.length||selectedProcessors.includes(p.processor))&&(price==="All"||p.price>=prices.find(x=>x.label===price)!.min&&p.price<=prices.find(x=>x.label===price)!.max)&&p.rating>=minRating&&(!grade.length||grade.includes(p.grade))&&(`${p.brand} ${p.model} ${p.cpu}`.toLowerCase().includes(search.toLowerCase()))),[selectedBrands,selectedRams,selectedStorage,selectedProcessors,price,minRating,grade,search]);
